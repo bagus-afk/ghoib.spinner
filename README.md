@@ -1,0 +1,2 @@
+# ghoib.spinner
+spinner.ghoib
