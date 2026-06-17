@@ -1,0 +1,458 @@
+#main{
+  background-color:black;
+}
+#teks {
+  font-size:75;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+  margin-bottom:25px;
+}
+#menu {
+  display:flex;
+  flex-wrap: wrap;
+  width:100%;
+  margin:auto;
+  justify-content: center;
+  align-items: center;
+}
+#rule {
+  font-family:Arial;
+  text-align:center;
+  font-size:20px;
+  width:150px;
+  height:50px;
+  border:none;
+  box-shadow:3px 5px 5px #2e7bb0;
+  border-radius:25px;
+  margin : 10px;
+  background-color:#3b99d9;
+}
+#kopi {
+  font-family:Arial;
+  text-align:center;
+  font-size:20px;
+  width:150px;
+  height:50px;
+  border:none;
+  box-shadow:3px 5px 5px #55a369;
+  border-radius:25px;
+  margin : 10px;
+  background-color:#6dd187;
+}
+#cs {
+  font-family:Arial;
+  text-align:center;
+  font-size:20px;
+  width:150px;
+  height:50px;
+  border:none;
+  box-shadow:3px 5px 5px #9c642c;
+  border-radius:25px;
+  margin : 10px;
+  background-color:#c98138;
+}
+#about {
+  font-family:Arial;
+  text-align:center;
+  font-size:20px;
+  width:150px;
+  height:50px;
+  border:none;
+  box-shadow:3px 5px 5px #994936;
+  border-radius:25px;
+  margin : 10px;
+  background-color:#c45e45;
+} 
+#ruleKotak {
+  flex-direction:column;
+  height:250px;
+  width:250px;
+  font-size:15px;
+  font-family:Arial;
+  border:none;
+  border-radius:10px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  margin:auto;
+  background-color:#c98138;
+  display:none;
+  cursor:pointer;
+  margin-top:26px;
+}
+#ruleKotak p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#ruleKotak ol {
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+#ruleKotak ol li {
+  margin-bottom: 6px;
+}
+#tombolTutup {
+  display: flex;
+  margin: 0 auto;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 20px;
+  background-color: #333;
+  color: white;
+  font-size: 14px;
+}
+#ruleKotak.aktif{
+  display:flex;
+}
+#kopiKotak {
+  display:none;
+  font-size:15px;
+  font-family:Arial;
+  flex-direction:column;
+  margin:auto;
+  background-color:#c45e45;
+  height:130px;
+  width:250px;
+  border-radius:10px;
+  align-items: center;
+  cursor:pointer;
+  margin-top:26px;
+}
+#kopiKotak p {
+  margin:5px;
+}
+#kopiKotak.aktifKopi{
+  display:flex;
+}
+#tombolTutupKopi {
+  display: flex;
+  margin: 0 auto;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 20px;
+  background-color: #333;
+  color: white;
+  font-size: 14px;
+}
+#aboutKotak {
+  display:none;
+  background-color:#6dd187;
+  font-family:Arial;
+  font-size:18px;
+  border-radius:10px;
+  justify-content: center;
+  align-items: center;
+  cursor:pointer;
+  margin:auto;
+  margin-top:26px;
+  flex-direction:column;
+  width:300px;
+  height:650px;
+}
+#aboutKotak h3 {
+  font-size:23px;
+  font-style:bold;
+  margin:5px;
+}
+#aboutKotak p {
+  font-size:15px;
+  margin:5px;
+}
+#aboutKotak.aktifAbout{
+  display:flex;
+}
+#tombolTutupAbout {
+  display: flex;
+  margin: auto;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 20px;
+  background-color: #333;
+  color: white;
+  font-size: 14px;
+}
+button:hover {
+  box-shadow: 0 0;
+  transform: translate(4px, 4px);
+  transition: all 150ms ease;
+}
+
+button:active {
+  transform: translate(6px, 6px);
+  box-shadow: 0 0;
+  filter: brightness(0.85);
+  transition: all 80ms ease;
+}
+
+
+
+
+
+
+
+
+#textRandom {
+  justify-content: center;
+  align-items: center;
+  margin:auto;
+  height:42px;
+  justify-self:center;
+  display:flex;
+}
+#text {
+  font-size:30px;
+  font-family:Arial;
+  margin-top:110px;
+  color:white;
+}
+#spinner {
+  justify-content:center;
+  margin:auto;
+  text-align:center;
+  margin-top:110px;
+  display:flex;
+  height:400px;
+  width:400px;
+  margin-top:1px;
+}
+* {
+    box-sizing: border-box;
+}
+
+.wapper {
+    width: 400px;
+    height: 400px;
+    background-color: #ccc;
+    border-radius: 50%;
+    border: 15px solid #dde;
+    position: relative;
+    overflow: hidden;
+    transition: 5s;
+}
+
+.wapper div {
+    height: 51%;
+    width: 160px;
+    position: absolute;
+    clip-path: polygon(100% 0, 50% 100%, 0 0);
+    transform: translateX(-50%);
+    transform-origin: bottom;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: #fff;
+    left: 104px;
+}
+
+.wapper .one {
+    background-color: #3f51b5;
+    left: 50%;
+}
+
+.wapper .two {
+    background-color: #3f5;
+    transform: rotate(45deg);
+}
+
+.wapper .three {
+    background-color: #9c245c;
+    transform: rotate(90deg);
+}
+
+.wapper .four {
+    background-color: rosybrown;
+    transform: rotate(135deg);
+}
+
+.wapper .five {
+    background-color: rebeccapurple;
+    transform: rotate(180deg);
+}
+
+.wapper .six {
+    background-color: blue;
+    transform: rotate(225deg);
+}
+
+.wapper .seven {
+    background-color: red;
+    transform: rotate(270deg);
+}
+
+.wapper .eight {
+    background-color: orange;
+    transform: rotate(315deg);
+}
+#arrowDiv {
+  justify-content:center;
+  margin:auto;
+  text-align:center;
+  margin-top:100px;
+  margin-bottom:1px;
+}
+.arrow {
+    margin-top:px;
+    position: ;
+    top: %;
+    left: 25%;
+    transform: translateX(-50%);
+    color: #fff;
+}
+
+.arrow::before {
+    content: "🔽";
+    font-size: 35px;
+}
+
+#spin {
+    position:  absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 99;
+    background-color: #e2e2e2;
+    text-transform: uppercase;
+    border: solid 8px #fff;
+    font-weight: bold;
+    font-size: 20px;
+    color: #a2a2a2;
+    width: 80px;
+    height: 80px;
+    font-family: sans-serif;
+    border-radius: 50%;
+    cursor: pointer;
+    outline: none;
+    letter-spacing: 1px;
+}
+#inventorislrh {
+  border-radius:5px;
+  margin:auto;
+  justify-content:center;
+  align-items:center;
+  display:grid;
+  margin-top:50px;
+  grid-template-columns:repeat(4, 1fr);
+  gap:5px;
+  background-color:#d7d9d7;
+  height:188px;
+  width:385px;
+}
+#karakter {
+  margin:5px;
+  border-radius:5px;
+  grid-row: span 2;
+  height:175px;
+  width:100px;
+  box-shadow:5px 5px 5px grey;
+  background-color:silver;
+}
+.inventori {
+  border-radius:5px;
+  height:70px;
+  width:80px;
+  box-shadow:5px 5px 5px grey;
+  background-color:silver;
+}
+#karakterIMG {
+  
+}
+#satu {
+  
+}
+#dua {
+  
+}
+#tiga {
+  
+}
+#empat {
+  
+}
+#lima {
+  
+}
+#enam {
+  
+}
+#tujuh {
+  
+}
+#delapan {
+  
+}
+#menang {
+  flex-direction:column;
+  height :200px;
+  width:300px;
+  border:none;
+  border-radius:10px;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  margin:auto;
+  display:none;
+  top:50%;
+  left:15%;
+  background-color:#43d169;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+#menang h3 {
+  padding:10px;
+  font-size:30px;
+  font-family:Arial;
+  font-style:bold;
+  margin:5px;
+}
+#menang p {
+  margin:5px;
+  padding:10px;
+  font-size:20px;
+  font-family:Arial;
+  font-style:italic;
+}
+#menang.aktif {
+  display:flex;
+  transform: scale(1);
+}
+#kalah {
+  height :200px;
+  width:300px;
+  flex-direction:column;
+  border:none;
+  border-radius:10px;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  margin:auto;
+  display:none;
+  top:50%;
+  left:15%;
+  background-color:#d14343;transition: opacity 0.4s ease, transform 0.4s ease;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+#kalah h3 {
+  padding:10px;
+  font-size:30px;
+  font-family:Arial;
+  font-style:bold;
+  margin:5px;
+}
+#kalah p {
+  margin:5px;
+  padding:10px;
+  font-size:20px;
+  font-family:Arial;
+  font-style:italic;
+}
+#kalah.aktif {
+  display:flex;
+  transform: scale(1);
+}
